@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvSensorTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sensor Data"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvTdsValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Today's TDS: No data"
+            android:textSize="18sp"
+            android:paddingBottom="20dp" />
+
+        <EditText
+            android:id="@+id/etManualTds"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter TDS value (ppm)"
+            android:inputType="numberDecimal"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/etFluoride"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Fluoride value (mg/L)"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnSaveSensorData"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Sensor Data"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>
